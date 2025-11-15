@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Pick the winner</title>
+    </head>
+    <body>
+        <div align="center">
+        <div class="header">
+            <h1 class="word">Todays winner</h1>
+
+        </div>
+
+        {%if user_name%}
+        <h4 class="bottom">Highest amount of purchase is done by {{user_name}},Whose contact number is {{phone_number}}</h4>
+         
+        <a href="/" class="btn">Entry page</a>
+
+        {% else%}
+        <h1 class="buttom">Click the button to see the winner </h1>
+        <a href="/winner" class="btn">See winner</a>
+        {% endif%}
+        </div>
+    </body>

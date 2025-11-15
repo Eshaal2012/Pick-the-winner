@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Pick the winner</title>
+    </head>
+    <body>
+        <div class="form-style-2">
+        <div class="form-style-2-heading">Customer details</div>
+        <form action="/details" method="POST">
+        <label for="user_name"><span>Name</span><input type="text" class="input-field" name="user_name" value="" placeholder="Enter Name">
+        </label>
+        <label for="contact_number"><span>Phone</span><input type="text" class="input-field" name="contact_number" value="" placeholder="Enter Phone number">
+        </label>
+        <label for="number_of_items"><span>Total items</span><input type="number" class="input-field" name="number_of_items" value="" placeholder="Enter the number of items">
+        </label>
+        <label for="amount"><span>Total amount</span><input type="number" class="input-field" name="amount" value="" placeholder="Enter the total amount">
+        </label>
+        <label for="current_date"><span>Date</span><input type="date" class="input-field" name="current_date" value="" placeholder="Today's Date">
+        </label>
+        <div>
+            <a href="/winner" class="btn">Todays winner</a>
+            <input type="submit" value="Submit"/>
+        </div>
+        </form>
+        </div>
+    </body>
+</html>
